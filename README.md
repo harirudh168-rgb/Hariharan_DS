@@ -47,8 +47,8 @@ I believe in continuous learning and improving my technical skills through pract
 My goal is to use Data Science to solve meaningful real-world problems, especially in healthcare.
 
 🤝 Connect With Me
-GitHub: [Your GitHub Profile]
+GitHub: [(https://github.com/harirudh168-rgb/Hariharan_DS/blob/main/README.md)]
 LinkedIn: [Your LinkedIn Profile]
-Email: [Your Professional Email]
+Email: [harirudh168@gmail,com]
 
 ⭐ Thank you for visiting my GitHub profile!
